@@ -1,0 +1,37 @@
+../weights/model.gguf: OK
+2026/12/16 15:33:12 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/agent/.local/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/16 15:33:18 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/16 15:33:18 INFO mlflow.store.db.utils: Updating database tables
+2026/12/16 15:33:23 INFO mlflow.tracking.fluent: Experiment with name 'LR7 regression' does not exist. Creating a new experiment.
+dev_off 0 0 True 284.4
+dev_on 0 0 True 84.9
+dev_off 4 0 True 714.0
+dev_on 4 0 True 435.5
+dev_off 8 0 True 155.1
+dev_on 8 0 True 320.9
+dev_off 12 0 True 288.8
+dev_on 12 0 True 808.8
+dev_off 16 0 False 51.8
+dev_on 16 0 False 101.1
+dev_off 20 0 False 797.8
+dev_on 20 0 False 539.0
+../weights/model.gguf: OK
+2026/12/16 22:03:13 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/agent/.local/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+dev_off 24 0 True 429.7
+dev_on 24 0 True 331.0
+dev_off 28 0 True 70.6
+dev_on 28 0 True 71.1
+dev_off 32 0 False 130.6
+dev_on 32 0 False 191.6
+dev_off 36 0 False 64.6
+dev_on 36 0 False 69.1
+base 1 0 True 82.1
+aa 1 0 True 87.2
+candidate 1 0 True 96.4
+fixed 1 0 True 85.3
+base 1 1 True 75.2
+aa 1 1 True 88.5
+candidate 1 1 True 79.2
+fixed 1 1 True 83.5
+base 1 2 True 92.1
+aa 1 2 True 93.0

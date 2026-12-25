@@ -1,0 +1,12 @@
+task,LR6_success,tool,chars,chars_removed
+13,True,search_files_by_filename,2795,795
+13,True,append_to_file,2690,690
+25,True,search_files,2793,793
+26,True,list_files,27692,25692
+27,True,list_files,27692,25692
+34,False,search_files_by_filename,3743,1743
+35,True,list_files,27692,25692
+35,True,delete_file,3641,1641
+38,False,list_files,27692,25692
+38,False,search_files_by_filename,2795,795
+38,False,list_files,27692,25692

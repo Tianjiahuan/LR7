@@ -1,0 +1,2 @@
+2026/12/17 13:06:14 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /workspace/scratch/1cd67c5ac6bd/recovery_runtime/venv/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+Trace audit: 370/370 PASS

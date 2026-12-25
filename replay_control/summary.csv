@@ -1,0 +1,11 @@
+﻿task,original_pass,off_pass,on_pass,off_input,on_input,off_output,on_output,off_ms,on_ms,action_sequence_match,final_answer_match,recorded_payload_diffs_off,recorded_payload_diffs_on,trace_id,parity_passed
+0,True,True,True,7649,7649,130,130,312.381,646.938,True,True,[],[],tr-74c0392e89db8e902db83d14fe72b84c,True
+4,True,True,True,22697,22697,717,717,278.581,449.0,True,True,[5],[5],tr-af45373d97d51593829d16bb011ef12d,True
+8,True,True,True,11892,11892,227,227,255.862,272.089,True,True,[],[],tr-994aa2d150730f66b11cc608deca066b,True
+12,True,True,True,15930,15930,381,381,290.629,300.964,True,True,[],[],tr-20fe22d1e299df546236491e27a94b23,True
+16,False,False,False,3704,3704,52,52,131.294,142.739,True,True,[],[],tr-b717bd57aaa9a6f93c30e9774eae9186,True
+20,False,False,False,15666,15666,266,266,350.57,310.99,True,True,[],[],tr-96d5cdcd00d1955f3df5f92f90beeed5,True
+24,True,True,True,8229,8229,417,417,198.743,253.967,True,True,[],[],tr-652cd7ea6799642718bfb5c966de5c92,True
+28,True,True,True,7906,7906,162,162,158.342,198.972,True,True,[],[],tr-0053aa0bf8e0e5083af292aeae6f7214,True
+32,False,False,False,12638,12638,302,302,243.66,232.483,False,True,"[2, 3]","[2, 3]",tr-477599a5ee00f8f364fe6696d72471c8,False
+36,False,False,False,15356,15356,189,189,749.27,165.73,True,True,[],[],tr-9ae3613a0b60c8f17ef993400ba11c1f,True

@@ -1,0 +1,105 @@
+../weights/model.gguf: OK
+2026/12/16 15:33:12 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/agent/.local/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/16 15:33:18 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/16 15:33:18 INFO mlflow.store.db.utils: Updating database tables
+2026/12/16 15:33:23 INFO mlflow.tracking.fluent: Experiment with name 'LR7 regression' does not exist. Creating a new experiment.
+dev_off 0 0 True 284.4
+dev_on 0 0 True 84.9
+dev_off 4 0 True 714.0
+dev_on 4 0 True 435.5
+dev_off 8 0 True 155.1
+dev_on 8 0 True 320.9
+dev_off 12 0 True 288.8
+dev_on 12 0 True 808.8
+dev_off 16 0 False 51.8
+dev_on 16 0 False 101.1
+dev_off 20 0 False 797.8
+dev_on 20 0 False 539.0
+../weights/model.gguf: OK
+2026/12/16 22:03:13 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/agent/.local/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+dev_off 24 0 True 429.7
+dev_on 24 0 True 331.0
+dev_off 28 0 True 70.6
+dev_on 28 0 True 71.1
+dev_off 32 0 False 130.6
+dev_on 32 0 False 191.6
+dev_off 36 0 False 64.6
+dev_on 36 0 False 69.1
+base 1 0 True 82.1
+aa 1 0 True 87.2
+candidate 1 0 True 96.4
+fixed 1 0 True 85.3
+base 1 1 True 75.2
+aa 1 1 True 88.5
+candidate 1 1 True 79.2
+fixed 1 1 True 83.5
+base 1 2 True 92.1
+aa 1 2 True 93.0
+Traceback (most recent call last):
+  File "/workspace/scratch/787bbbaf4270/LR7/eval.py", line 102, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/787bbbaf4270/LR7/eval.py", line 98, in main
+    for v in ('base','aa','candidate','fixed'):evaluate(v,i,k)
+                                               ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/787bbbaf4270/LR7/eval.py", line 74, in evaluate
+    if agent.reason=='model_or_protocol_error':raise RuntimeError(agent.trace[-1])
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: {'kind': 'episode_error', 'error': 'Server disconnected without sending a response.'}
+2026/12/16 22:41:07 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+start.sh: line 16:    41 Killed                  "$binary" -m "$model" --alias Qwen/Qwen3-4B-Instruct-2507 --host 127.0.0.1 --port 8080 -ngl 0 -c 16384 -np 1 -t 6 -tb 7 --poll 0 --poll-batch 0 --cache-ram 2048 --no-kv-unified --cache-prompt --jinja > runs/server.log 2>&1
+../weights/model.gguf: OK
+2026/12/16 22:41:29 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/agent/.local/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+Traceback (most recent call last):
+  File "/workspace/scratch/787bbbaf4270/LR7/eval.py", line 102, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/787bbbaf4270/LR7/eval.py", line 98, in main
+    for v in ('base','aa','candidate','fixed'):evaluate(v,i,k)
+                                               ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/787bbbaf4270/LR7/eval.py", line 74, in evaluate
+    if agent.reason=='model_or_protocol_error':raise RuntimeError(agent.trace[-1])
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: {'kind': 'episode_error', 'error': 'Server disconnected without sending a response.'}
+2026/12/16 22:41:48 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+recover.sh: line 16:    16 Killed                  "$binary" -m "$model" --alias Qwen/Qwen3-4B-Instruct-2507 --host 127.0.0.1 --port 8080 -ngl 0 -c 16384 -np 1 -t 6 -tb 7 --poll 0 --poll-batch 0 --cache-ram 256 --no-kv-unified --cache-prompt --jinja > runs/server.log 2>&1
+../weights/model.gguf: OK
+2026/12/16 22:42:32 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/agent/.local/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+candidate 1 2 True 238.1
+fixed 1 2 True 57.1
+base 2 0 False 49.9
+aa 2 0 False 37.9
+candidate 2 0 False 37.8
+fixed 2 0 False 35.8
+base 2 1 False 34.1
+aa 2 1 False 37.6
+candidate 2 1 False 34.7
+fixed 2 1 False 36.7
+base 2 2 False 38.3
+aa 2 2 False 34.7
+candidate 2 2 False 34.2
+fixed 2 2 False 34.7
+base 3 0 True 40.9
+aa 3 0 True 37.1
+candidate 3 0 True 36.9
+fixed 3 0 True 32.7
+base 3 1 True 33.0
+aa 3 1 True 35.8
+candidate 3 1 True 34.9
+fixed 3 1 True 39.4
+base 3 2 True 34.6
+aa 3 2 True 32.8
+candidate 3 2 True 35.5
+fixed 3 2 True 34.7
+base 5 0 True 42.9
+aa 5 0 True 37.0
+candidate 5 0 True 34.4
+fixed 5 0 True 42.3
+base 5 1 True 49.3
+aa 5 1 True 39.5
+candidate 5 1 True 41.4
+fixed 5 1 True 38.4
+base 5 2 True 41.5
+aa 5 2 True 38.0
+candidate 5 2 True 37.1
+fixed 5 2 True 39.4

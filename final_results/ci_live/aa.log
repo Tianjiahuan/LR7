@@ -1,0 +1,4 @@
+Actual live summaries: base vs aa
+Local execution of the gate command; not a remote CI job.
+PASS ['all thresholds satisfied']
+gate exit=0

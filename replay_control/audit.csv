@@ -1,0 +1,11 @@
+﻿task,outcome_match,answer_match,exact_tokens,semantic_match,spans_checked,trace_id
+0,True,True,True,True,True,tr-74c0392e89db8e902db83d14fe72b84c
+12,True,True,True,True,True,tr-20fe22d1e299df546236491e27a94b23
+16,True,True,True,True,True,tr-b717bd57aaa9a6f93c30e9774eae9186
+20,True,True,True,True,True,tr-96d5cdcd00d1955f3df5f92f90beeed5
+24,True,True,True,True,True,tr-652cd7ea6799642718bfb5c966de5c92
+28,True,True,True,True,True,tr-0053aa0bf8e0e5083af292aeae6f7214
+32,True,True,True,True,True,tr-477599a5ee00f8f364fe6696d72471c8
+36,True,True,True,True,True,tr-9ae3613a0b60c8f17ef993400ba11c1f
+4,True,True,True,True,True,tr-af45373d97d51593829d16bb011ef12d
+8,True,True,True,True,True,tr-994aa2d150730f66b11cc608deca066b

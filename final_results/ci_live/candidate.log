@@ -1,0 +1,4 @@
+Actual live summaries: base vs candidate
+Local execution of the gate command; not a remote CI job.
+FAIL ['protected tasks lost']
+gate exit=1

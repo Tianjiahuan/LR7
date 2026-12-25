@@ -1,0 +1,29 @@
+Copied base 3_0.json
+Snapshot saved.
+2026-12-16T22:55:46 45 /380 {'base': 7, 'aa': 6, 'candidate': 6, 'fixed': 6, 'dev_off': 10, 'dev_on': 10}
+Copied aa 3_0.json
+Copied candidate 3_0.json
+Copied fixed 3_0.json
+Snapshot saved.
+2026-12-16T22:57:47 48 /380 {'base': 7, 'aa': 7, 'candidate': 7, 'fixed': 7, 'dev_off': 10, 'dev_on': 10}
+Copied base 3_1.json
+Copied aa 3_1.json
+Copied candidate 3_1.json
+Snapshot saved.
+2026-12-16T22:59:47 51 /380 {'base': 8, 'aa': 8, 'candidate': 8, 'fixed': 7, 'dev_off': 10, 'dev_on': 10}
+Copied base 3_2.json
+Copied aa 3_2.json
+Copied candidate 3_2.json
+Copied fixed 3_1.json
+Snapshot saved.
+2026-12-16T23:01:48 55 /380 {'base': 9, 'aa': 9, 'candidate': 9, 'fixed': 8, 'dev_off': 10, 'dev_on': 10}
+Copied base 5_0.json
+Copied aa 5_0.json
+Copied fixed 3_2.json
+Snapshot saved.
+2026-12-16T23:03:48 58 /380 {'base': 10, 'aa': 10, 'candidate': 9, 'fixed': 9, 'dev_off': 10, 'dev_on': 10}
+Copied base 5_1.json
+Copied candidate 5_0.json
+Copied fixed 5_0.json
+Snapshot saved.
+2026-12-16T23:05:49 61 /380 {'base': 11, 'aa': 10, 'candidate': 10, 'fixed': 10, 'dev_off': 10, 'dev_on': 10}

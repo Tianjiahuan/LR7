@@ -1,0 +1,16 @@
+2026/12/16 22:46:31 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/agent/.local/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/16 22:46:40 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/16 22:46:40 INFO mlflow.store.db.utils: Updating database tables
+2026/12/16 22:46:44 INFO mlflow.tracking.fluent: Experiment with name 'LR7 controlled recorded-response replay' does not exist. Creating a new experiment.
+0 True
+4 True
+8 True
+12 True
+16 True
+20 True
+24 True
+28 True
+32 False
+36 True
+Parity: 9/10; median ms off/on 267.221/263.028
+2026/12/16 22:46:51 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...

@@ -1,0 +1,22 @@
+LR7 阶段检查点
+
+1. 已保留原来的 AgentDojo、Qwen3-4B、MLflow、GitHub Actions 和全部实际完成的运行结果。
+2. 本次重新执行了全部 9 项无模型 pytest 测试，全部通过。
+3. trace_audit.csv 核对实际 MLflow 追踪记录的根节点、父子关系、调用顺序、Token 和标签。仅检查已有的真实结果。
+4. dashboards/checkpoint.md 为俄语阶段记录，非最终实验报告。正式评估未结束前，gate 的 ERROR 为预期行为。
+5. 继续评估：
+   Linux/WSL: bash start.sh /path/model.gguf /path/llama-server
+   Windows: 在 PyCharm Terminal 使用与实验一致的 llama.cpp b12919 和同一 GGUF 权重：
+   powershell -File continue.ps1 -ModelPath "C:\path\model.gguf" -ServerPath "C:\path\llama-server.exe"
+   Windows 脚本在当前 Linux 环境未实际测试。模型权重及服务端程序不包含在压缩包中。
+6. 每个完整运行都会保存 JSON。中断后再次执行会自动跳过已经完成的运行。
+7. 所有正式评估每种版本均达到 90 条结果后，执行：
+   python dashboard.py
+   python checkpoint.py
+   python audit_traces.py
+   python -m pytest tests/
+8. 完成真实评估后再运行 GitHub Actions。现有本地 CI 日志是合成测试数据的验证，并非远程 CI 执行记录。
+
+本次补充：replay_control/ 为10道题真实模型答案的受控复现记录（不是20次新的模型推理）；audit.md 解释动态文件时间差异。runtime_note.md 记录恢复服务时的资源参数变化，因此新旧耗时不宜直接归因于候选版本。
+全部380次真实实验完成后执行 python finalize_lr7.py。该程序拒绝不完整或非真实结果，自动进行测试、追踪审计并生成最终分析草稿。在完整数据尚未具备的当前阶段，只验证了它能够正确拒绝不完整数据。
+Linux/WSL 自动续跑并汇总：bash run_to_finish.sh /path/model.gguf /path/llama-server。先前启动的模型进程运行时，不要再次启动同一个模型；可用 watch_live.py 监控原项目并同步结果。单次同步已经过验证，完整自动流程还需等待全部380次真实运行结束。
